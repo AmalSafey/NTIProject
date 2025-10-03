@@ -1,0 +1,12 @@
+[
+  { "partialReportName": "Invalid Report 1" },
+  { "partialReportName": "Wrong Report" },
+  { "partialReportName": "Fake Report" },
+  { "partialReportName": "UnknownReport" },
+  { "partialReportName": "Test Report X" },
+  { "partialReportName": "NotExist Report" },
+  { "partialReportName": "InvalidData123" },
+  { "partialReportName": "MissingReport" },
+  { "partialReportName": "Report DoesNotExist" },
+  { "partialReportName": "Error Report Sample" }
+]

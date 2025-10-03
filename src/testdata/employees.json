@@ -1,0 +1,57 @@
+[
+  {
+    "firstName": " ",
+    "middleName": "User",
+    "lastName": "One",
+    "username": "testuser1",
+    "password": "Password123!",
+    "newAdminUsername": "testuser1",
+    "newAdminPassword": "Password123"
+  },
+  {
+    "firstName": "User",
+    "middleName": " ",
+    "lastName": "One",
+    "username": "testuser1",
+    "password": "Password123!",
+    "newAdminUsername": "testuser1",
+    "newAdminPassword": "Password123"
+  },
+  {
+    "firstName": "User",
+    "middleName": "One",
+    "lastName": "  ",
+    "username": "testuser1",
+    "password": "Password123!",
+    "newAdminUsername": "testuser1",
+    "newAdminPassword": "Password123"
+  },
+
+  {
+    "firstName": "Amal",
+    "middleName": "Mohamed",
+    "lastName": "Fawzi",
+    "username": "test",
+    "password": "Password123!",
+    "newAdminUsername": "test",
+    "newAdminPassword": "Password123"
+  },
+  {
+    "firstName": "Amal",
+    "middleName": "Mohamed",
+    "lastName": "Fawzi",
+    "username": "testone",
+    "password": "Passwo",
+    "newAdminUsername": "test",
+    "newAdminPassword": "Passwo"
+  },
+  {
+    "firstName": "Sara",
+    "middleName": "Mohamed",
+    "lastName": "Hassan",
+    "username": "sara123",
+    "password": "Sara@123",
+    "newAdminUsername": "sara123",
+    "newAdminPassword": "Sara@123"
+  }
+]
